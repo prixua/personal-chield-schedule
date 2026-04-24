@@ -1,0 +1,95 @@
+{
+  "elieser": {
+    "displayName": "Eliéser",
+    "displayMode": "presence",
+    "presenceLabel": "a Lavínia/Natália",
+    "behaviors": [
+      {
+        "startDate": "2026-04-22",
+        "endDate": "2026-04-23",
+        "description": "Eliéser com Lavínia/Natália",
+        "isPresent": true
+      },
+      {
+        "startDate": "2026-04-24",
+        "endDate": "2026-04-26",
+        "description": "Mãe delas",
+        "isPresent": false
+      },
+      {
+        "startDate": "2026-04-27",
+        "endDate": "2026-04-28",
+        "description": "Eliéser com Lavínia/Natália",
+        "isPresent": true
+      },
+      {
+        "startDate": "2026-04-29",
+        "endDate": "2026-04-30",
+        "description": "Mãe delas",
+        "isPresent": false
+      },
+      {
+        "startDate": "2026-05-01",
+        "endDate": "2026-05-03",
+        "description": "Eliéser com Lavínia/Natália",
+        "isPresent": true
+      },
+      {
+        "startDate": "2026-05-04",
+        "endDate": "2026-05-05",
+        "description": "Mãe delas",
+        "isPresent": false
+      }
+    ]
+  },
+  "claudia": {
+    "displayName": "Cláudia",
+    "displayMode": "presence",
+    "presenceLabel": "o Miguel/Gabriel",
+    "behaviors": [
+      {
+        "startDate": "2026-04-13",
+        "endDate": "2026-04-23",
+        "description": "Cláudia com Miguel/Gabriel",
+        "isPresent": true
+      },
+      {
+        "startDate": "2026-04-24",
+        "endDate": "2026-04-26",
+        "description": "Pai deles",
+        "isPresent": false
+      },
+      {
+        "startDate": "2026-04-27",
+        "endDate": "2026-05-07",
+        "description": "Cláudia com Miguel/Gabriel",
+        "isPresent": true
+      },
+      {
+        "startDate": "2026-05-08",
+        "endDate": "2026-05-10",
+        "description": "Pai deles",
+        "isPresent": false
+      }
+    ]
+  },
+  "eleuterio": {
+    "displayName": "Eleutério",
+    "displayMode": "description",
+    "presenceLabel": "",
+    "behaviors": [
+      {
+        "startDate": "2024-04-25",
+        "endDate": "2024-04-25",
+        "description": "Eleutério folga",
+        "isPresent": false
+      },
+      {
+        "startDate": "2024-04-26",
+        "endDate": "2024-04-26",
+        "description": "Eleutério trabalha",
+        "isPresent": true
+      }
+    ]
+  }
+}
